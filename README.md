@@ -1,4 +1,4 @@
-<h1 align="left">Hi! I'm <code>&lt;/Juan&gt;</code></h1>
+<h1 align="left">Hi! I'm <code>&lt;/Juan&gt;</code></h1>h
 <p align="left">
   I'm a <strong>Full-Stack Software Developer</strong>, with experience in web development, backend APIs, databases, and interactive interfaces. I like combining creativity and technology, and here I share personal and professional projects while I keep improving my skills.
 </p>
